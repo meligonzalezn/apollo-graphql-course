@@ -1,0 +1,13 @@
+{
+    "terminal.integrated.profiles.osx": {
+      "graphos": {
+        "path": "zsh",
+        "args": ["-l"],
+        "env": {
+          "APOLLO_KEY": "service:odyssey-airlock-mqrqkbd:Z7a9HiRaI8BhBjfjwpAwZA",
+          "APOLLO_GRAPH_REF": "odyssey-airlock-mqrqkbd@current",
+        }
+      }
+    },
+    "terminal.integrated.defaultProfile.osx": "graphos"
+  }
